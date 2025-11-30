@@ -1,0 +1,16 @@
+# Data
+data/SmolSSE/
+data/structures/train/*.poscar
+
+# Logs
+lit_logs/wandb/
+lit_logs/amorph-gen
+
+# Pycache
+__pycache__/
+
+# macOS poop 
+.DS_Store
+
+# traj movie
+tmp/traj_render.mov
