@@ -22,7 +22,7 @@ pip install ase dpdata numpy scipy matplotlib tqdm wandb jupyterlab
 
 ## Data
 
-The amorphous structures for Li-Si-P-S were salvaged from the [DP-Gen](https://github.com/deepmodeling/dpgen) process during the MLFF development for my 2024 ACS AMI Li-Si-P-S paper.
+The amorphous structures for Li-Si-P-S were salvaged from the [DP-Gen](https://github.com/deepmodeling/dpgen) process during the MLFF development for [my previous work (ACS Appl. Mater. Interfaces, 2024) on Li-Si-P-S SSE](https://pubs.acs.org/doi/abs/10.1021/acsami.4c00618).
 
 The structures are from early stages of the DP-Gen process, so they might not be the most accurate. They serve for testing purposes only.
 
